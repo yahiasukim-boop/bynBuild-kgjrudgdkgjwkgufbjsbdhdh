@@ -1,0 +1,30 @@
+name: today_pioneers_smart_games
+description: مدينة الألعاب الذكية - عباقرة طلائع الغد
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/images/pioneers_logo.png
+  adaptive_icon_background: "#101B3D"
+  adaptive_icon_foreground: assets/images/pioneers_logo.png
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/pioneers_logo.png
